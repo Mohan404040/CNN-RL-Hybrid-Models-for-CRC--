@@ -1,2 +1,7 @@
-# CNN-RL-Hybrid-Models-for-CRC-
-CNN + Reinforcement Learning (RL) hybrid models for Colorectal Cancer (CRC) are advanced AI architectures designed to solve specific challenges in medical imaging that standard Deep Learning (DL) models struggle with primarily the massive size of histology images and the need for sequential decision making.
+# CNN + Reinforcement Learning Experiments
+
+See the [main project README](../README.md) for the research objective, notebook index and evaluation cautions.
+
+This folder archives Kather 2016 colorectal histology experiments combining deep learning models with reinforcement-learning-based adaptive learning-rate control.
+
+Portfolio maintainer: [Mohan V S](https://github.com/Mohan404040), Dayananda Sagar University.
