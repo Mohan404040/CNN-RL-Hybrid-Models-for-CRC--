@@ -8,7 +8,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&size=19&duration=3400&pause=1000&color=2F81F7&center=true&vCenter=true&width=730&lines=Deep%20Learning%20%2B%20Reinforcement%20Learning;Adaptive%20Learning%20Rate%20Research)](https://git.io/typing-svg)
 
-[GitHub](https://github.com/Mohan404040) · [LinkedIn](https://www.linkedin.com/in/mohan077/) · [Portfolio](https://mohan-v-s-aiml-portfolio.lovable.app/)
+[GitHub](https://github.com/Mohan404040) · [LinkedIn](https://www.linkedin.com/in/mohan077/)
 
 </div>
 
@@ -50,4 +50,4 @@ Research prototype for computational histopathology, not a clinical diagnostic p
 ## Researcher
 **Mohan V S** · AI & Robotics · Dayananda Sagar University. See also the [CNN baseline repository](https://github.com/Mohan404040/CNN_BASELINE_MODLES_FOR_CRC-).
 
-[GitHub](https://github.com/Mohan404040) · [LinkedIn](https://www.linkedin.com/in/mohan077/) · [Portfolio](https://mohan-v-s-aiml-portfolio.lovable.app/)
+[GitHub](https://github.com/Mohan404040) · [LinkedIn](https://www.linkedin.com/in/mohan077/)
